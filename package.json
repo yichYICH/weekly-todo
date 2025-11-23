@@ -1,0 +1,22 @@
+{
+  "version": "1.0.0",
+  "name": "weekly-todo-engineering",
+  "scripts": {
+    "preview": "vite preview",
+    "build": "vite build",
+    "dev": "vite"
+  },
+  "devDependencies": {
+    "vite": "^5.1.4",
+    "@vitejs/plugin-vue": "^5.0.0",
+    "autoprefixer": "^10.4.18",
+    "postcss": "^8.4.35",
+    "tailwindcss": "^3.4.1"
+  },
+  "type": "module",
+  "dependencies": {
+    "lucide-vue-next": "^0.344.0",
+    "vue": "^3.4.0"
+  },
+  "private": true
+}
